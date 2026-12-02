@@ -12,7 +12,7 @@ One pack of instant noodles, fully upgraded: exact amounts, timed steps, two var
 python3 main.py && cat /output/entry.txt
 ```
 
-The recipe is written to `/output/entry.txt` on every run, byte for byte the same.
+The line is written to `/output/entry.txt` on every run, byte for byte the same.
 
 ---
 
